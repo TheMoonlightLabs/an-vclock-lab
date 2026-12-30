@@ -1,0 +1,7 @@
+name = "an-app-vclock-lab"
+main = "src/index.js"
+compatibility_date = "2025-12-01"
+
+[[routes]]
+pattern = "app-vclock-lab.sorcora.com"
+custom_domain = true
